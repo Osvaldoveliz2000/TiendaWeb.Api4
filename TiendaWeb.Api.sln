@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TiendaWeb.Api", "TiendaWeb.Api.csproj", "{795AC862-AB9A-4294-AC44-277E11F463B8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{795AC862-AB9A-4294-AC44-277E11F463B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{795AC862-AB9A-4294-AC44-277E11F463B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{795AC862-AB9A-4294-AC44-277E11F463B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{795AC862-AB9A-4294-AC44-277E11F463B8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A8FDD216-5E76-4C76-A063-51822B537BE0}
+	EndGlobalSection
+EndGlobal
